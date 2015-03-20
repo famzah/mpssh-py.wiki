@@ -1,1 +1,1 @@
-Welcome to the mpssh-py wiki!
+Please use the "Pages" navigation on the right, in order to review the available Wiki pages.
