@@ -1,1 +1,1 @@
-Please use the "Pages" navigation on the right, in order to review the available Wiki pages.
+Please use the "**Pages**" navigation on the right, in order to review the available Wiki pages.
